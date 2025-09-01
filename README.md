@@ -84,6 +84,17 @@ The application uses several image processing techniques:
 3. **Canny Edge Detection**: Identifies strong edges (outlines) based on intensity gradients
 4. **Inversion**: Flips the binary image so edges appear as dark lines on a light background, mimicking a pencil sketch
 
+
+Example :
+
+
+![sketch_20250901_121149](https://github.com/user-attachments/assets/8aef5653-2e27-4c3e-a60f-3c2ed828b62a)
+
+
+
+
+
+
 ## Tips for Better Results
 
 - Run the application in good lighting conditions for best results
